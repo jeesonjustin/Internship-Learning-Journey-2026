@@ -201,15 +201,19 @@ Projects/
 * Input validation and search
 * Dashboard statistics
 
-## Week 14 – Introduction to Angular & Fundamentals
+### Week 14 – Angular Fundamentals
 
-- Introduction to Angular and TypeScript.
-- Node.js and Angular CLI installation.
-- Angular project creation and execution using `ng serve`.
-- Understanding Angular project structure.
-- Introduction to components and templates.
-- Exploring interpolation, property binding, event binding, and two-way data binding.
-- **Status:** In Progress
+- Angular environment setup using Node.js, npm, and Angular CLI.
+- TypeScript fundamentals: variables, functions, arrays, objects, interfaces, and classes.
+- Angular project structure and standalone components.
+- Templates, interpolation, and data binding.
+- Directives and control flow (`@if`, `@for`, `ngClass`, `ngStyle`).
+- Services and Dependency Injection.
+- Angular Routing and navigation.
+- Template-driven Forms and Reactive Forms.
+- Form validation, FormBuilder, and form submission.
+
+**Status:** Completed
 
 ---
 
