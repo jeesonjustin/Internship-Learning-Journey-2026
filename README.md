@@ -201,7 +201,7 @@ Projects/
 * Input validation and search
 * Dashboard statistics
 
-### Week 14 – Angular Fundamentals
+## Week 14 – Angular Fundamentals
 
 - Angular environment setup using Node.js, npm, and Angular CLI.
 - TypeScript fundamentals: variables, functions, arrays, objects, interfaces, and classes.
