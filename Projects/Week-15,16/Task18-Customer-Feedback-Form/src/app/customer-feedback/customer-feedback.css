@@ -1,0 +1,219 @@
+
+/* Main Page */
+.page-container {
+  min-height: 100vh;
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+/* Page Header */
+.page-header {
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 30px;
+}
+
+.page-header h1 {
+  font-size: 34px;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.page-header p {
+  font-size: 16px;
+  opacity: 0.9;
+  margin: 0;
+}
+
+/* Feedback Form Card */
+.feedback-card {
+  max-width: 550px;
+  margin: 0 auto;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+  box-sizing: border-box;
+}
+
+/* Card Heading */
+.card-heading {
+  margin-bottom: 28px;
+}
+
+.card-heading h2 {
+  color: #252b45;
+  font-size: 24px;
+  margin: 0 0 8px;
+}
+
+.card-heading p {
+  color: #777e91;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Form Groups */
+.form-group {
+  margin-bottom: 22px;
+}
+
+.form-group label {
+  display: block;
+  color: #333b55;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+/* Input, Select and Textarea */
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #dce1ec;
+  border-radius: 9px;
+  background: #f9faff;
+  color: #333b55;
+  font-size: 14px;
+  font-family: inherit;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.12);
+  background: #ffffff;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #a0a6b5;
+}
+
+/* Validation Messages */
+.error-message {
+  display: block;
+  color: #e04b5a;
+  font-size: 12px;
+  margin-top: 7px;
+}
+
+/* Submit Button */
+.submit-button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.submit-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(102, 126, 234, 0.3);
+}
+
+.submit-button:disabled {
+  background: #b9bfd0;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+/* Submitted Feedback Card */
+.submitted-card {
+  max-width: 550px;
+  margin: 30px auto 0;
+  padding: 30px 35px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+  box-sizing: border-box;
+}
+
+.success-heading {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.success-heading h2 {
+  color: #269b72;
+  font-size: 22px;
+  margin: 0 0 8px;
+}
+
+.success-heading p {
+  color: #777e91;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Submitted Details */
+.feedback-details {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.detail-item {
+  padding: 14px;
+  border-radius: 9px;
+  background: #f5f6fc;
+  overflow-wrap: anywhere;
+}
+
+.detail-item span {
+  display: block;
+  color: #777e91;
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+
+.detail-item strong {
+  color: #333b55;
+  font-size: 15px;
+}
+
+.detail-item p {
+  color: #333b55;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .page-container {
+    padding: 30px 15px;
+  }
+
+  .page-header h1 {
+    font-size: 27px;
+  }
+
+  .feedback-card,
+  .submitted-card {
+    padding: 25px 20px;
+  }
+
+  .card-heading h2 {
+    font-size: 21px;
+  }
+}
