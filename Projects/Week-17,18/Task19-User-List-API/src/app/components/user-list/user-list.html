@@ -1,0 +1,58 @@
+
+<div class="user-container">
+
+  <h1>User Management</h1>
+  <p>View and manage registered users.</p>
+
+  <div class="user-summary">
+    <h3>All Users</h3>
+    <span>Total Users: {{ users().length }}</span>
+  </div>
+
+  <!-- Search Section -->
+  <div class="search-container">
+    <input
+      type="search"
+      placeholder="Search users by name..."
+      [value]="searchTerm()"
+      (input)="onSearch($event)"
+      aria-label="Search users by name"
+    />
+  </div>
+
+  <!-- User Table -->
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Username</th>
+          <th>Email</th>
+          <th>Phone</th>
+          <th>Website</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        @for (user of filteredUsers(); track user.id) {
+          <tr>
+            <td>{{ user.id }}</td>
+            <td>{{ user.name }}</td>
+            <td>{{ user.username }}</td>
+            <td>{{ user.email }}</td>
+            <td>{{ user.phone }}</td>
+            <td>{{ user.website }}</td>
+          </tr>
+        } @empty {
+          <tr>
+            <td colspan="6">
+              No matching users found.
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+
+</div>
