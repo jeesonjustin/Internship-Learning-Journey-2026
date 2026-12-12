@@ -1,59 +1,151 @@
-# Task19UserListAPI
+# Task 19 – User List API Integration
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.2.5.
+An Angular application that fetches user information from an external REST API and displays it in a clean, responsive User Management dashboard.
 
-## Development server
+## Project Overview
 
-To start a local development server, run:
+This project demonstrates REST API integration using Angular HttpClient, reusable services, TypeScript interfaces and Angular Signals.
+
+The application retrieves user data from the JSONPlaceholder API and displays it in a structured table with real-time search functionality.
+
+## Features
+
+- **REST API Integration:** Fetches user data using Angular HttpClient.
+- **Reusable Service:** Handles API communication through UserService.
+- **TypeScript Interface:** Defines a structured User model.
+- **Reactive State Management:** Uses Angular Signals to manage API data.
+- **Computed Signals:** Dynamically filters users based on search input.
+- **Real-Time Search:** Supports case-insensitive and partial-name matching.
+- **User Management Table:** Displays ID, Name, Username, Email, Phone and Website.
+- **Responsive UI:** Clean dashboard layout with a styled data table.
+- **Total User Count:** Displays the number of retrieved users.
+
+## Technologies Used
+
+- Angular 22
+- TypeScript
+- RxJS
+- Angular HttpClient
+- Angular Signals
+- HTML5
+- CSS3
+- Vitest
+- Git and GitHub
+
+## API Reference
+
+**JSONPlaceholder – Users API**
+
+Endpoint:
+
+`https://jsonplaceholder.typicode.com/users`
+
+HTTP Method: `GET`
+
+The API returns sample user information, which is displayed in the application.
+
+## Project Structure
+
+```text
+src/
+└── app/
+    ├── components/
+    │   └── user-list/
+    │       ├── user-list.ts
+    │       ├── user-list.html
+    │       ├── user-list.css
+    │       └── user-list.spec.ts
+    ├── models/
+    │   └── user.ts
+    ├── services/
+    │   ├── user.ts
+    │   └── user.spec.ts
+    ├── app.ts
+    ├── app.html
+    └── app.config.ts
+```
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js and npm
+- Angular CLI
+- Visual Studio Code (recommended)
+
+### Installation
+
+Clone the repository or navigate to the project directory.
+
+Install the project dependencies:
+
+```bash
+npm install
+```
+
+### Development Server
+
+Start the Angular development server:
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Open your browser and navigate to:
 
-## Code scaffolding
+`http://localhost:4200/`
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+The application automatically reloads when source files are modified.
 
-```bash
-ng generate component component-name
-```
+### Building the Project
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
+Run the following command to create a production build:
 
 ```bash
 ng build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+The compiled build files are stored in the `dist/` directory.
 
-## Running unit tests
+### Running Unit Tests
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+Execute the unit tests using Vitest:
 
 ```bash
 ng test
 ```
 
-## Running end-to-end tests
+## Testing Results
 
-For end-to-end (e2e) testing, run:
+- Production build completed successfully.
+- All 4 automated tests passed.
+- API data retrieval verified.
+- Search functionality tested.
+- Local application execution verified.
 
-```bash
-ng e2e
-```
+## Git and GitHub
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+The project was developed using a feature branch workflow.
 
-## Additional Resources
+**Branch:** `feature/task19-user-list-api`
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+**Commit:**
+
+`feat(task19): implement user list API integration`
+
+The completed implementation was pushed to GitHub and merged into the `main` branch through a Pull Request.
+
+## Learning Outcomes
+
+- REST API integration in Angular.
+- HttpClient and dependency injection.
+- Services and TypeScript interfaces.
+- RxJS Observables.
+- Angular Signals and computed values.
+- Dynamic data filtering and search.
+- Component-based application development.
+- Git branching, commits and Pull Requests.
+
+## Project Status
+
+**Completed**
