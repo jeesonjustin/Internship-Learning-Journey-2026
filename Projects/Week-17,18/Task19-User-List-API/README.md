@@ -8,6 +8,20 @@ This project demonstrates REST API integration using Angular HttpClient, reusabl
 
 The application retrieves user data from the JSONPlaceholder API and displays it in a structured table with real-time search functionality.
 
+## Application Screenshots
+
+### 1. User Management Dashboard
+
+![User Management Dashboard](../../../Assets/Screenshots/Week-17,18/User-List-API/user-management-dashboard.png)
+
+### 2. Search Results
+
+![User Search Results](../../../Assets/Screenshots/Week-17,18/User-List-API/user-search-results.png)
+
+### 3. No Search Results
+
+![No Search Results](../../../Assets/Screenshots/Week-17,18/User-List-API/no-search-results.png)
+
 ## Features
 
 - **REST API Integration:** Fetches user data using Angular HttpClient.
